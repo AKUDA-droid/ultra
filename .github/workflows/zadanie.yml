@@ -30,4 +30,4 @@ jobs:
           context: .
           push: true
           # Тег: ghcr.io/ИМЯ_ПОЛЬЗОВАТЕЛЯ/НАЗВАНИЕ_РЕПОЗИТОРИЯ:latest
-          tags: ghcr.io/${{ github.repository }}:latest
+         tags: ghcr.io/${{ github.repository_owner }}/${{ github.event.repository.name }}:latest
